@@ -22,6 +22,7 @@ Aplicación Shiny didáctica que explica, paso a paso, un metaanálisis de gener
 | Archivo | Descripción |
 |---|---|
 | `app.R` | Aplicación completa |
+| `script_metaanalisis.R` | Script de R con el análisis del ejemplo, sin la aplicación (incluye los datos) |
 | `datos_ejemplo.csv` | Datos de ejemplo en castellano (separador `;`, coma decimal) |
 | `example_data.csv` | Los mismos datos en inglés (separador `,`, punto decimal) |
 | `Dockerfile` | Para ejecutar la aplicación en un contenedor Docker |
@@ -102,6 +103,7 @@ A teaching Shiny app that explains, step by step, a reliability generalization m
 | File | Description |
 |---|---|
 | `app.R` | The complete app |
+| `script_metaanalisis.R` | R script with the example analysis, without the app (data included; comments in Spanish) |
 | `datos_ejemplo.csv` | Example data in Spanish (`;` separator, decimal comma) |
 | `example_data.csv` | The same data in English (`,` separator, decimal point) |
 | `Dockerfile` | To run the app in a Docker container |
