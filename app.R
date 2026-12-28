@@ -92,7 +92,7 @@ details{margin-bottom:1.6rem} summary{cursor:pointer;color:#0b6470;margin-bottom
 
 # Interfaz ----------------------------------------------------------------------
 ui <- page_sidebar(
-  title = "Metaanálisis paso a paso con metafor",
+  title = "Metaanálisis paso a paso con metafor (Hernández-Mendo, Morales-Sánchez, Reigal y Rodríguez Medina, 2026)",
   window_title = "Metaanálisis paso a paso",
   lang = "es",
   fillable = FALSE,
