@@ -1,0 +1,9 @@
+.git/
+.gitignore
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.Rplots.pdf
+.DS_Store
