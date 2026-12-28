@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Si usas esta aplicación, cítala así. / If you use this app, please cite it as below."
+message: "Cita esta aplicación con su DOI: https://doi.org/10.5281/zenodo.25721398 / Please cite this app using its DOI: https://doi.org/10.5281/zenodo.25721398"
 type: software
 title: "Metaanálisis paso a paso con metafor (Meta-analysis step by step with metafor)"
 abstract: >-
@@ -22,7 +22,9 @@ authors:
   - family-names: "Rodríguez-Medina"
     given-names: "Jairo"
     orcid: "https://orcid.org/0000-0002-6466-5525"
-version: "1.0.0"
+version: "1.0.1"
+# DOI general: lleva siempre a la última versión / Concept DOI: always resolves to the latest version
+doi: "10.5281/zenodo.25721398"
 date-released: "2026-12-28"
 license: GPL-3.0-only
 repository-code: "https://github.com/jairodmed/metaanalisis"

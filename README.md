@@ -1,5 +1,7 @@
 # Metaanálisis paso a paso con metafor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25721398.svg)](https://doi.org/10.5281/zenodo.25721398)
+
 Antonio Hernández-Mendo ([ORCID](https://orcid.org/0000-0002-0002-1325))  
 Verónica Morales-Sánchez ([ORCID](https://orcid.org/0000-0001-6943-9896))  
 Rafael E. Reigal ([ORCID](https://orcid.org/0000-0001-6689-6936))  
@@ -75,9 +77,9 @@ En la versión en línea, los archivos subidos se procesan en el servidor que al
 
 ### Cómo citar
 
-Hernández-Mendo, A., Morales-Sánchez, V., Reigal, R. E. y Rodríguez-Medina, J. (2026). *Metaanálisis paso a paso con metafor* (Versión 1.0.0) [Software]. https://github.com/jairodmed/metaanalisis
+Hernández-Mendo, A., Morales-Sánchez, V., Reigal, R. E. y Rodríguez-Medina, J. (2026). *Metaanálisis paso a paso con metafor* [Software]. Zenodo. https://doi.org/10.5281/zenodo.25721398
 
-Cada versión publicada se archiva en Zenodo con su propio DOI; si está disponible, inclúyelo en la cita.
+Este DOI lleva siempre a la última versión. Para citar una versión concreta, añade su número y usa su propio DOI, que figura en Zenodo.
 
 Cita también el paquete metafor (Viechtbauer, 2010).
 
@@ -155,9 +157,9 @@ In the online version, uploaded files are processed on the server that hosts the
 
 ### How to cite
 
-Hernández-Mendo, A., Morales-Sánchez, V., Reigal, R. E., & Rodríguez-Medina, J. (2026). *Metaanálisis paso a paso con metafor* [Meta-analysis step by step with metafor] (Version 1.0.0) [Computer software]. https://github.com/jairodmed/metaanalisis
+Hernández-Mendo, A., Morales-Sánchez, V., Reigal, R. E., & Rodríguez-Medina, J. (2026). *Metaanálisis paso a paso con metafor* [Meta-analysis step by step with metafor] [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25721398
 
-Each published version is archived in Zenodo with its own DOI; include it in the citation when available.
+This DOI always leads to the latest version. To cite a specific version, add its number and use its own DOI, shown in Zenodo.
 
 Please also cite the metafor package (Viechtbauer, 2010).
 

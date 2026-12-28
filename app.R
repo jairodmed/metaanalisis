@@ -1,6 +1,6 @@
 # =============================================================================
 # Metaanálisis paso a paso con metafor / Meta-analysis step by step with metafor
-# (Hernández-Mendo, Morales-Sánchez, Reigal y Rodríguez Medina, 2026)
+# (Hernández-Mendo, Morales-Sánchez, Reigal y Rodríguez-Medina, 2026)
 #
 # Aplicación Shiny didáctica, en castellano e inglés. Incluye un ejemplo con
 # DATOS SIMULADOS (no deben citarse como resultados) y permite subir datos propios.
@@ -288,8 +288,8 @@ fila_col <- function(nombre, oblig, es, en) tags$tr(tags$td(nombre), tags$td(if 
 ui <- page_sidebar(
   title = div(class = "barra",
               div(div(class = "tit", B("Metaanálisis paso a paso con metafor", "Meta-analysis step by step with metafor")),
-                  div(class = "cita", B("(Hernández-Mendo, Morales-Sánchez, Reigal y Rodríguez Medina, 2026)",
-                                        "(Hernández-Mendo, Morales-Sánchez, Reigal, & Rodríguez Medina, 2026)"))),
+                  div(class = "cita", B("(Hernández-Mendo, Morales-Sánchez, Reigal y Rodríguez-Medina, 2026)",
+                                        "(Hernández-Mendo, Morales-Sánchez, Reigal, & Rodríguez-Medina, 2026)"))),
               radioButtons("lang", NULL, c("Castellano" = "es", "English" = "en"), inline = TRUE, width = "auto")),
   window_title = "Metaanálisis paso a paso",
   lang = "es", fillable = FALSE,
