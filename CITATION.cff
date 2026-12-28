@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "Si usas esta aplicación, cítala así. / If you use this app, please cite it as below."
+type: software
+title: "Metaanálisis paso a paso con metafor (Meta-analysis step by step with metafor)"
+abstract: >-
+  Aplicación Shiny didáctica, en castellano e inglés, que explica paso a paso un
+  metaanálisis de generalización de la fiabilidad (alfa de Cronbach) con el paquete
+  metafor de R. Incluye un ejemplo con datos simulados y permite analizar datos propios.
+  / A bilingual (Spanish and English) teaching Shiny app that explains, step by step, a
+  reliability generalization meta-analysis (Cronbach's alpha) with the R package metafor.
+  It includes an example with simulated data and lets users analyse their own data.
+authors:
+  - family-names: "Hernández-Mendo"
+    given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0002-0002-1325"
+  - family-names: "Morales-Sánchez"
+    given-names: "Verónica"
+    orcid: "https://orcid.org/0000-0001-6943-9896"
+  - family-names: "Reigal"
+    given-names: "Rafael E."
+    orcid: "https://orcid.org/0000-0001-6689-6936"
+  - family-names: "Rodríguez-Medina"
+    given-names: "Jairo"
+    orcid: "https://orcid.org/0000-0002-6466-5525"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: GPL-3.0-only
+repository-code: "https://github.com/jairodmed/metaanalisis"
+url: "https://obsertools.jairodmed.org/app/metaanalisis"
+keywords:
+  - meta-analysis
+  - metaanálisis
+  - reliability generalization
+  - generalización de la fiabilidad
+  - Cronbach's alpha
+  - metafor
+  - Shiny
+  - R
+references:
+  - type: article
+    title: "Conducting meta-analyses in R with the metafor package"
+    authors:
+      - family-names: "Viechtbauer"
+        given-names: "Wolfgang"
+    journal: "Journal of Statistical Software"
+    year: 2010
+    volume: 36
+    issue: 3
+    start: 1
+    end: 48
+    doi: "10.18637/jss.v036.i03"
