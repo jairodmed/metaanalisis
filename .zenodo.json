@@ -1,0 +1,43 @@
+{
+  "title": "Metaanálisis paso a paso con metafor (Meta-analysis step by step with metafor)",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "gpl-3.0-only",
+  "language": "spa",
+  "description": "<p><strong>Abrir la aplicación / Open the app:</strong> <a href=\"https://obsertools.jairodmed.org/app/metaanalisis\">https://obsertools.jairodmed.org/app/metaanalisis</a></p><p>Aplicación Shiny didáctica, en castellano e inglés, que explica paso a paso un metaanálisis de generalización de la fiabilidad (alfa de Cronbach) con el paquete metafor de R. Incluye un ejemplo con datos simulados y permite analizar datos propios.</p><p>A bilingual (Spanish and English) teaching Shiny app that explains, step by step, a reliability generalization meta-analysis (Cronbach's alpha) with the R package metafor. It includes an example with simulated data and lets users analyse their own data.</p>",
+  "creators": [
+    {
+      "name": "Hernández-Mendo, Antonio",
+      "orcid": "0000-0002-0002-1325"
+    },
+    {
+      "name": "Morales-Sánchez, Verónica",
+      "orcid": "0000-0001-6943-9896"
+    },
+    {
+      "name": "Reigal, Rafael E.",
+      "orcid": "0000-0001-6689-6936"
+    },
+    {
+      "name": "Rodríguez-Medina, Jairo",
+      "orcid": "0000-0002-6466-5525"
+    }
+  ],
+  "keywords": [
+    "meta-analysis",
+    "metaanálisis",
+    "reliability generalization",
+    "generalización de la fiabilidad",
+    "Cronbach's alpha",
+    "metafor",
+    "Shiny",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://obsertools.jairodmed.org/app/metaanalisis",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}
