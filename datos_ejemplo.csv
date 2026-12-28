@@ -1,0 +1,16 @@
+﻿muestra;estudio;pais;n;alfa;items;edad_media;formato
+S01;E01;Brasil;590;0,58;3;14,9;papel
+S02;E01;Brasil;173;0,72;3;13;papel
+S03;E02;Serbia;365;0,6;3;13,8;papel
+S04;E03;Malasia;436;0,58;3;16,4;papel
+S05;E04;Canadá;412;0,74;3;40,4;online
+S06;E04;Canadá;290;0,69;3;17,4;online
+S07;E05;España;766;0,59;3;13,7;papel
+S08;E06;Portugal;1148;0,65;3;18,5;online
+S09;E07;Portugal;239;0,71;3;14,4;papel
+S10;E08;República Checa;243;0,74;3;21,5;online
+S11;E09;China;526;0,64;3;19,8;papel
+S12;E10;España;150;0,78;3;26,5;online
+S13;E11;Grecia;134;0,79;3;24;papel
+S14;E12;Argentina;669;0,59;3;15,2;online
+S15;E13;Paraguay;120;0,78;3;16,8;papel
